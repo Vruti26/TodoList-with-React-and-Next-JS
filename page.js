@@ -33,7 +33,7 @@ renderTask=mainTask.map(function(t,i){
   return (
     <>
     <body className='bg-sky-50' >
-    <h1 className='bg-sky-900 text-white p-4  text-2xl font-bold text-center '>My TodoList</h1>
+    <h1 className='bg-sky-900 text-white p-4  text-2xl font-bold text-center '>My Todo List</h1>
     <form  onSubmit={submitHandler}>
       <input type="text" className='border-zinc-800 border-2 m-5 py-3 px-5 rounded' placeholder="Enter Task here" value={title} onChange={(e)=>{settitle(e.target.value)}}/>
       <input type="text" className='border-zinc-800 border-2 m-5 py-3 px-4 rounded' placeholder="Enter Description" value={desc} onChange={(e)=>{setdesc(e.target.value)}}/>
